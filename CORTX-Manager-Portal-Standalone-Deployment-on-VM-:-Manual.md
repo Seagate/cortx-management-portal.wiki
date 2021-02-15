@@ -24,3 +24,10 @@
    $ cp -r node-v12.13.0-linux-x64 /opt/nodejs/
    ``` 
 </p>
+
+# Install Cortx-Management-Portal:
+
+1. Install Cortx-Management-Portal RPM using the following command:
+```
+$ sudo rpm -i http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/csm-web/last_successful/cortx-csm_web-2.0.0-22_df3ad00.x86_64.rpm
+```
