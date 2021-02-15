@@ -41,9 +41,9 @@
    ``` 
 </p>
 
-# Install Cortx-Management-Portal:
+# Install Cortx Management Portal:
 
-1. Install Cortx-Management-Portal RPM using the following command:
+1. Install Cortx Management Portal RPM using the following command:
 ```
 $ sudo rpm -i http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/csm-web/last_successful/cortx-csm_web-2.0.0-22_df3ad00.x86_64.rpm
 ```
@@ -54,6 +54,6 @@ $ sudo rpm -i http://cortx-storage.colo.seagate.com/releases/cortx/components/gi
 
    ```shell
 
-   $ systemctl enable csm_web
-   $ systemctl start csm_web
+   $ sudo systemctl enable csm_web
+   $ sudo systemctl start csm_web
    ``` 
