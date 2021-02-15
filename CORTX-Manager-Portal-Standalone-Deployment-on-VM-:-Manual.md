@@ -23,6 +23,13 @@
    $ mkdir /opt/nodejs
    $ cp -r node-v12.13.0-linux-x64 /opt/nodejs/
    ``` 
+
+3. Create log directory using following command
+
+   ```shell
+
+   $ mkdir -p /var/log/seagate/csm
+   ``` 
 </p>
 
 # Install Cortx-Management-Portal:
