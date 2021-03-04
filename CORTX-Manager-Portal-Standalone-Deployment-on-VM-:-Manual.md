@@ -36,7 +36,7 @@
 
    ```shell
 
-   $ wget https://github.com/Seagate/cortx-manager/blob/main/cicd/auxiliary/stx.pem
+   $ wget https://raw.githubusercontent.com/Seagate/cortx-manager/main/cicd/auxiliary/stx.pem
    $ mv stx.pem /etc/ssl/stx
    ``` 
 </p>
